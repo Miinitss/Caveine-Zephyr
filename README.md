@@ -8,7 +8,7 @@
 <p align="center">
   <strong>Caveine Zephyr</strong> menjaga ritme obrolan, ketenangan diskusi, dan jejak perubahan pesan di seluruh saluran <strong>Empire of Caveine</strong>.<br/>
   <em>Light breeze over busy channels, keeping conversations calm.</em> 🫧<br/>
-  <sub>🔒 <a href="https://bit.ly/4xbtZru">Privacy Policy</a> · Empire of Caveine · Private Showcase</sub>
+  <sub>🔒 <a href="https://bit.ly/4xbtZru">Privacy Policy</a> · Empire of Caveine · Closed-Source Showcase</sub>
 </p>
 
 <p align="center">
@@ -71,5 +71,5 @@
 </details>
 
 <p align="center">
-  <sub>made with calm tides &amp; pastel dreams · <a href="https://bit.ly/4xbtZru">Privacy Policy</a> · <strong>Empire of Caveine</strong> · Private Showcase by <strong>Minits</strong></sub>
+  <sub>made with calm tides &amp; pastel dreams · <a href="https://bit.ly/4xbtZru">Privacy Policy</a> · <strong>Empire of Caveine</strong> · Closed-Source Showcase by <strong>Minits</strong></sub>
 </p>
