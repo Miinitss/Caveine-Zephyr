@@ -9,6 +9,18 @@
 
 
 
+
+## Seri 5.1
+> Pembaruan seri 5.1.
+
+### 5.1.0 · 26 Des 2026
+Penghapusan pengingat ganda dan sinkronisasi pengaturan portal web.
+
+**✨ Fitur Baru (1)**
+- Menyiapkan sinkronisasi pengaturan modul dari portal web secara otomatis.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Menonaktifkan pengiriman pengingat jadwal ganda agar seluruh pengingat terpusat melalui Caveine Support.
 ## Seri 5.0
 > Pembaruan seri 5.0.
 
