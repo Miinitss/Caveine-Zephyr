@@ -7,6 +7,18 @@
 
 
 
+
+## Seri 4.9
+> Pembaruan seri 4.9.
+
+### 4.9.0 · 26 Des 2026
+Pembaruan v4.9.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Menambahkan tampilan posisi peringkat warga (`#urutan / total`) pada perintah `/level`
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Perbaikan perintah `/level` yang sempat gagal membaca tema kartu pribadi warga
 ## Seri 4.8
 > Pembaruan seri 4.8.
 
