@@ -8,6 +8,18 @@
 
 
 
+
+## Seri 5.0
+> Pembaruan seri 5.0.
+
+### 5.0.0 · 26 Des 2026
+Pembaruan v5.0.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Tampilan baru `/lb` berupa kartu gambar klasemen modern dengan tombol menuju halaman peringkat dan pilihan kategori termasuk Voice Time
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Perbaikan kesalahan tampilan pada perintah `/level` saat fitur musim belum dibuka
 ## Seri 4.9
 > Pembaruan seri 4.9.
 
