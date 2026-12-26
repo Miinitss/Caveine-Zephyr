@@ -12,6 +12,12 @@
 ## Seri 5.0
 > Pembaruan seri 5.0.
 
+
+### 5.0.1 · 26 Des 2026
+Pembaruan v5.0.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memulihkan perintah `/level`, `/lb`, dan `/xp` agar selalu aktif dengan tampilan klasemen adaptif
 ### 5.0.0 · 26 Des 2026
 Pembaruan v5.0.0 untuk peningkatan fitur dan stabilitas.
 
