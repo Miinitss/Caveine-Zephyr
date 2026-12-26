@@ -6,9 +6,52 @@
 
 
 
+
+## Seri 4.8
+> Pembaruan seri 4.8.
+
+
+### 4.8.0 · 26 Des 2026
+Pembaruan v4.8.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (2)**
+- Pengumuman naik level otomatis kini memakai pesan dan saluran pilihan serta otomatis memberikan hadiah role saat warga mencapai level tertentu
+- Tampilan kartu `/level` kini mengikuti tema bawaan server dan tetap menghormati pengaturan pribadi warga beserta pintasan menuju halaman pengaturan kartu rank
+
+**🐞 Perbaikan & Peningkatan (3)**
+- Perintah `/level` dan `/lb` kini otomatis mengikuti status pembukaan musim sehingga hanya dapat dibuka warga saat Season 6 sudah resmi dimulai
+- Pemeriksaan format kalender pada `/xp launch` diperketat agar jadwal rilis otomatis tercatat akurat dan langsung diterapkan seketika
+- Perhitungan penambahan dan pengurangan XP warga saat aktivitas berlangsung bersamaan kini lebih rapat serta penutupan bot lebih rapi
+## Seri 4.7
+> Pembaruan seri 4.7.
+
+
+### 4.7.0 · 23 Des 2026
+Pembaruan v4.7.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Penambahan perintah `/xp launch` untuk mengatur jadwal rilis publik Leveling Season 6 secara dinamis
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Pengamanan pembaruan status bot dan pembersihan tugas saat bot dimatikan
 ## Seri 4.6
 > Pembaruan seri 4.6.
 
+
+
+### 4.6.2 · 23 Des 2026
+Pembaruan v4.6.2 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (4)**
+- Perbaikan klasemen bulanan dan mingguan pada `/lb` agar menampilkan peringkat sesuai periode aktif
+- Pengaktifan pencatatan XP otomatis saat aktif mengobrol dan berada di ruang suara
+- Perhitungan XP dan level saat `/xp add` serta `/xp remove` kini lebih akurat ketika ada aktivitas bersamaan
+- Perbaikan pencatatan riwayat pengurangan XP serta pembersihan papan periode saat pergantian musim
+### 4.6.1 · 23 Des 2026
+Pembaruan v4.6.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memperbaiki perhitungan penalti XP berganda agar tidak pernah berbalik menjadi bonus positif.
 ### 4.6.0 · 22 Des 2026
 Hadirnya fondasi sistem leveling Season 6 lengkap dengan perintah `/level`, `/lb`, dan `/xp`.
 
