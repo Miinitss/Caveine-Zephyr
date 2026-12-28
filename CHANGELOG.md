@@ -19,6 +19,12 @@
 
 
 
+
+### 5.4.4 · 29 Des 2026
+Pembaruan v5.4.4 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Menyelaraskan tampilan kartu rank `/level` agar konsisten dengan pratinjau web dan mengarahkan tombol Edit Kartu Rank langsung ke halaman Rank.
 ### 5.4.3 · 28 Des 2026
 Penyelarasan tema bawaan kartu peringkat dan penyegaran latar otomatis.
 
