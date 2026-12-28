@@ -10,6 +10,54 @@
 
 
 
+
+
+
+## Seri 5.4
+> Pembaruan seri 5.4.
+
+
+
+
+### 5.4.3 · 28 Des 2026
+Penyelarasan tema bawaan kartu peringkat dan penyegaran latar otomatis.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Menyelaraskan warna tema bawaan kartu peringkat agar hasil di `/level` sesuai dengan pilihan di situs, sekaligus menyegarkan gambar latar segera setelah diubah.
+### 5.4.2 · 27 Des 2026
+Pembaruan v5.4.2 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memperbaiki tampilan gambar latar kartu bawaan server pada `/level` agar sesuai dengan yang disimpan di web.
+### 5.4.1 · 27 Des 2026
+Pembaruan v5.4.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Menyelaraskan gambar latar dan tingkat transparansi kartu `/level` agar sesuai dengan pengaturan bawaan server.
+### 5.4.0 · 26 Des 2026
+Pembaruan v5.4.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Mendesain ulang gambar klasemen `/lb` menjadi lebih besar, lebih jelas, dan bertema hijau sage lembut.
+## Seri 5.3
+> Pembaruan seri 5.3.
+
+### 5.3.0 · 26 Des 2026
+Pembaruan v5.3.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Menyambungkan aturan filter media, tautan, dan jadwal kunci channel dari situs agar langsung berlaku pada `Caveine Zephyr`.
+## Seri 5.2
+> Pembaruan seri 5.2.
+
+### 5.2.0 · 26 Des 2026
+Pembaruan v5.2.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Memperbarui tampilan gambar `/lb` agar lebih besar, tajam, dan menampilkan foto profil warga serta mengganti balasan `/level` menjadi kartu gambar bergaya situs lengkap dengan tombol edit kartu.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memperbaiki pengambilan foto profil pada klasemen `/lb` agar tidak tampil sebagai kotak kosong.
 ## Seri 5.1
 > Pembaruan seri 5.1.
 
@@ -190,12 +238,12 @@ Pembaruan v4.1.0 untuk peningkatan fitur dan stabilitas.
 > Pembaruan besar generasi ke-4 dengan slowmode ramah obrolan, Radar deteksi konflik, mode log-only, dan kontrol akses AI.
 
 ### 4.0.0 · 5 Des 2026
-Rilis perdana Caveine Zephyr v4.0.0 dengan sistem Radar konflik, kurva slowmode adaptif, mode `log_only`, serta kontrol visibilitas CaveineAI per channel.
+Rilis perdana Caveine Zephyr v4.0.0 dengan sistem Radar konflik, kurva slowmode adaptif, mode pantau saja, serta pengaturan tampilan CaveineAI di tiap saluran.
 
 **✨ Fitur Baru (6)**
-- Menambahkan sistem Radar Deteksi Konflik dengan profil khusus (`standard`, `arena_debat`, `off`) untuk memantau eskalasi chat tanpa mengganggu obrolan santai
-- Menambahkan mode `log_only` untuk pemantauan topik, heatmap jam sibuk, dan Radar tanpa memasang slowmode
-- Menambahkan pengaturan akses CaveineAI per channel (`auto`, `public_anon`, `staff_only`, `blocked`) via `/channel set` dan `/channel list`
+- Menambahkan sistem Radar Deteksi Konflik dengan pilihan profil (standar, arena debat, atau nonaktif) untuk memantau eskalasi chat tanpa mengganggu obrolan santai
+- Menambahkan mode pantau saja untuk pemantauan topik, heatmap jam sibuk, dan Radar tanpa memasang slowmode
+- Menambahkan pengaturan akses CaveineAI per saluran (otomatis, anonim publik, terbatas, atau diblokir) via `/channel set` dan `/channel list`
 - Menambahkan sistem Konsultan AI mingguan dengan persetujuan semi-otomatis maupun otomatis serta tombol reset aturan channel
 - Menambahkan pengenalan otomatis channel baru agar CaveineAI langsung memahami daftar channel publik yang aktif
 - Menambahkan perintah `/changelog` untuk melihat daftar pembaruan bot secara privat
