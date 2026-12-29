@@ -1,6 +1,18 @@
 # Changelog — Caveine Zephyr
 
 
+
+## Seri 2.0
+> Pembaruan seri 2.0.
+
+### 2.0.0 · 30 Des 2026
+Pembaruan v2.0.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Pengaturan filter media serta jadwal kunci channel otomatis kini dipusatkan di Zephyr, lengkap dengan dukungan pilihan hari dan jadwal lintas tengah malam.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Daftar channel di panel pengelolaan kini menampilkan nama asli sesuai akses Zephyr dan perubahan pengaturan langsung diterapkan.
 ## Seri 1.9
 > Pembaruan seri 1.9.
 
