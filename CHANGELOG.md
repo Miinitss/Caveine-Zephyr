@@ -14,9 +14,24 @@
 
 
 
+
+## Seri 5.6
+> Pembaruan seri 5.6.
+
+### 5.6.0 · 29 Des 2026
+Pembaruan v5.6.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Menyesuaikan siklus klasemen bulanan (reset tiap tanggal 10 pukul 00:00 WIB) dan mingguan (per 7 hari dari tanggal 10) serta menambahkan pengiriman otomatis sorotan peringkat setiap pukul 06:00 WIB ke channel pilihan.
 ## Seri 5.5
 > Pembaruan seri 5.5.
 
+
+### 5.5.1 · 29 Des 2026
+Pembaruan v5.5.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memperbaiki pemuatan gambar latar Kartu Rank pada perintah `/level` agar gambar berukuran penuh tampil utuh tanpa terpotong.
 ### 5.5.0 · 29 Des 2026
 Pembaruan v5.5.0 untuk peningkatan fitur dan stabilitas.
 
