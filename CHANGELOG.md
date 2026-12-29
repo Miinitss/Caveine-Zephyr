@@ -4,6 +4,13 @@
 ## Seri 1.9
 > Pembaruan seri 1.9.
 
+
+### 1.9.1 · 29 Des 2026
+Pembaruan v1.9.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (2)**
+- Menghadirkan pemrosesan langsung untuk penghapusan aturan, penyesuaian catatan pantauan, dan jeda pendinginan saluran dari halaman web
+- Mempercepat pembukaan formulir perubahan pada panel pendamping agar langsung merespons tanpa menunggu lama
 ### 1.9.0 · 29 Des 2026
 Pembaruan v1.9.0 untuk peningkatan fitur dan stabilitas.
 
