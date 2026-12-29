@@ -13,6 +13,19 @@
 
 
 
+
+## Seri 5.5
+> Pembaruan seri 5.5.
+
+### 5.5.0 · 29 Des 2026
+Pembaruan v5.5.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (2)**
+- Menambahkan pilihan periode Semua Waktu, Bulanan, dan Mingguan pada menu `/lb` beserta tampilan kenaikan `+LVL` dan `+XP`.
+- Mendukung aturan penggabungan bonus XP serta pengelompokan khusus tingkatan langganan YouTube agar tidak bertumpuk satu sama lain.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memperbaiki pemuatan gambar latar Kartu Rank pada perintah `/level` agar latar pilihan server maupun unggahan pribadi warga tampil sebagaimana mestinya.
 ## Seri 5.4
 > Pembaruan seri 5.4.
 
